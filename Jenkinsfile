@@ -11,7 +11,7 @@ pipeline {
         stage('Clone Repository') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/ranveer2920/docker-jenkins-project.git'
+                    url: 'https://github.com/Shreya0507/jenkins-docker-integration.git'
             }
         }
 
